@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pvp_hand_swap",
+  "version": "1.0.0",
+  "name": "PvP Hand Swapper",
+  "description": "Automatically swaps your main hand after every attack. Configurable via M key.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pvphandswap.PvpHandSwapMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4"
+  }
+}
